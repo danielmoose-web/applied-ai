@@ -6,6 +6,34 @@
 <title>Daniel Moose | AI Evaluation, Learning Design & Program Leadership</title>
 <meta name="description" content="Daniel Moose works in AI evaluation and quality, with 14 years in public education and leadership experience across schools, sports, and nonprofits. Explore his projects and try the Applied AI Lab.">
 <link rel="stylesheet" href="assets/portfolio.css">
+<style>
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.home-hero h1 {
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+
+.hero-portrait {
+  width: 100%;
+  max-width: 340px;
+  border-radius: var(--radius);
+}
+
+@media (max-width: 850px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-portrait {
+    max-width: 300px;
+  }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,13 +56,16 @@
 </details>
 </header>
 <main id="main" class="container">
-<section class="hero" aria-labelledby="intro-title">
+<section class="hero home-hero" aria-labelledby="intro-title">
+<div>
 <h1 id="intro-title">AI evaluation, learning design, and program leadership</h1>
 <p class="intro">I studied philosophy because I wanted to understand what makes a judgment worth trusting. I spent 14 years in public education and led programs in schools, sports, and nonprofits. Today I apply that experience to AI evaluation and build training that helps people decide when to trust AI output, when to verify it, and when a person needs to step in.</p>
 <div class="actions">
 <a class="button" href="lab/studio/Index.html?demo=1">Try the AI Lab demo</a>
 <a class="button secondary" href="#projects">View selected work</a>
 </div>
+</div>
+<img class="hero-portrait" src="assets/portfolio/daniel-moose-portrait.jpg" width="700" height="700" alt="Daniel Moose smiling in warm amber light">
 </section>
 <section class="section" id="projects" aria-labelledby="projects-title">
 <div class="section-heading">
